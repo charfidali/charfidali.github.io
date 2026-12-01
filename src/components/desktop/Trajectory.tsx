@@ -63,6 +63,7 @@ export function Trajectory({ agent }: { agent: Agent }) {
         </div>
 
         <ol ref={listRef} className="trace-list" aria-label={t.agent.panel}>
+          {status === 'idle' && trace.length === 0 && <li className="px-4 py-4 text-xs leading-relaxed text-white/55">{t.agent.idleHint}</li>}
           {trace.map((e) => (
             <li key={e.i} className="trace-row">
               <ThumbView thumb={e.thumb} />

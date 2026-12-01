@@ -74,6 +74,7 @@
     "stopped": "Steuerung an Sie übergeben",
     "done": "Episode abgeschlossen",
     "idle": "bereit",
+    "idleHint": "Noch kein Lauf. Mit „Wiederholen“ bewertet ein Agent diesen Lebenslauf in ca. 20 Sekunden – oder erkunden Sie den Desktop selbst.",
     "skip": "Überspringen",
     "replay": "Wiederholen",
     "download": "trajectory.jsonl herunterladen",
