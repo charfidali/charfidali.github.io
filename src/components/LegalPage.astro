@@ -1,0 +1,18 @@
+---
+import Layout from './Layout.astro';
+interface Props { title: string }
+const { title } = Astro.props;
+---
+<Layout lang="de" title={`${title} – Mohamed Ali Charfi`} description={title} path={Astro.url.pathname} noindex>
+  <main class="mx-auto max-w-2xl px-5 py-12 text-white/85">
+    <p class="mb-8"><a href="/" class="link">← Mohamed Ali Charfi</a></p>
+    <h1 class="text-3xl font-semibold text-white">{title}</h1>
+    <div class="legal mt-6 space-y-4 text-[15px] leading-relaxed"><slot /></div>
+  </main>
+</Layout>
+<style is:global>
+  @reference "../styles/global.css";
+  .legal h2 { @apply mt-8 text-lg font-semibold text-white; }
+  .legal a { @apply text-accent underline; }
+  .todo { @apply rounded-lg border border-amber-300/50 bg-amber-300/10 p-4 text-amber-100; }
+</style>
