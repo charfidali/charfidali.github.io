@@ -74,6 +74,7 @@
     "stopped": "control handed to you",
     "done": "episode complete",
     "idle": "idle",
+    "idleHint": "No run yet. Press Replay to watch an agent evaluate this CV in ~20 seconds — or just explore the desktop yourself.",
     "skip": "Skip",
     "replay": "Replay",
     "download": "download trajectory.jsonl",

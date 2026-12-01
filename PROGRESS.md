@@ -23,8 +23,12 @@ Playwright's bundled browser isn't installed) to get screenshots in `shots/`.
 - Grader: 4 criteria, reward 0.94, verdict HIRE, self-aware note, "Get in touch".
 - Reduced motion ⇒ no run, static desktop.
 
-## Phase 3 – terminal + i18n
-- (pending)
+## Phase 3 – terminal + i18n ✅
+- Terminal: help, whoami, skills, contact, cat cv, lang de|en (+ clear, ↑/↓ history).
+- EN at `/`, DE at `/de/` (hreflang); German browsers redirected once unless a language
+  was chosen explicitly (`localStorage["lang"]`).
+- `scripts/check.mjs`: 28 interaction/a11y checks (terminal, i18n, keyboard, drag,
+  focus areas, skip link, run interruption, JSONL, legal pages, no cookies) — all pass.
 
 ## Phase 4 – mobile, perf, SEO, deploy
 - (pending)
