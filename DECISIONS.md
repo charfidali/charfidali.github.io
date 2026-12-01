@@ -17,7 +17,7 @@ Choices made while building autonomously, with the reason. Revisit any of them f
 5. **"Latest role", not "current role".** The Originator AI contract ended 10/2026, so the
    hero says "Latest: AI Environment & Evaluation Engineer · Originator AI".
 6. **Focus areas for the Settings app** (AI & Agents, Full-Stack Web, Mobile, DevOps &
-   Tools, IT Support) are groupings of skills that already appear in the CV; they only
+   Tools; "IT Support" was removed on 2026-12-01 because no listed skill matched it) are groupings of skills that already appear in the CV; they only
    drive highlighting, they add no new facts.
 7. **Projects without descriptions stay without descriptions.** Only the Flutter app has
    one in the CV; the others show their category and the GitHub link.

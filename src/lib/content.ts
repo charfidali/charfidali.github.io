@@ -61,7 +61,7 @@ export function expId(i: number) {
  * in Experience / Settings; they never add facts. Matching is done on the EN skill list,
  * by index, so both languages highlight the same roles.
  */
-export const FOCUS_AREAS = ['ai', 'fullstack', 'mobile', 'devops', 'it'] as const;
+export const FOCUS_AREAS = ['ai', 'fullstack', 'mobile', 'devops'] as const;
 export type FocusArea = (typeof FOCUS_AREAS)[number];
 
 const FOCUS_KEYWORDS: Record<FocusArea, string[]> = {
@@ -69,7 +69,6 @@ const FOCUS_KEYWORDS: Record<FocusArea, string[]> = {
   fullstack: ['Java', 'Spring Boot', 'Angular', 'Node.js', 'REST APIs', 'SQL', 'JavaScript', 'JEE', '.NET', 'Symfony', 'PHP', 'Microservices', 'Full-Stack', 'MySQL', 'PostgreSQL', 'Microsoft SQL Server', 'HTML', 'CSS', 'Software Testing'],
   mobile: ['Flutter', 'Dart', 'Mobile Development', 'Mobile', 'UI/UX'],
   devops: ['Docker', 'Git', 'CI/CD', 'Jenkins', 'Scrum', 'UML', 'Debugging'],
-  it: ['IT Support', 'Hardware & Maintenance', 'Windows', 'Networking (LAN, TCP/IP)', 'User Management'],
 };
 
 /** Which focus areas each experience entry (by index) matches. */
