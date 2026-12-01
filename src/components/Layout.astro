@@ -1,0 +1,108 @@
+---
+import '../styles/global.css';
+import type { Lang } from '../lib/content';
+import interLatin from '@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url';
+
+interface Props {
+  lang: Lang;
+  title: string;
+  description: string;
+  /** Path of this page without language prefix, e.g. "/" */
+  path?: string;
+  /** Pages with language alternates get hreflang links + the browser-language redirect. */
+  alternates?: boolean;
+  noindex?: boolean;
+}
+
+const { lang, title, description, path = '/', alternates = false, noindex = false } = Astro.props;
+const site = Astro.site!;
+const enUrl = new URL(path, site).href;
+const deUrl = new URL(`/de${path}`, site).href;
+const canonical = new URL(Astro.url.pathname, site).href;
+const ogImage = new URL(`/og-${lang}.png`, site).href;
+---
+
+<!doctype html>
+<html lang={lang} data-mode="recruiter">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex" />}
+    {alternates && (
+      <>
+        <link rel="alternate" hreflang="en" href={enUrl} />
+        <link rel="alternate" hreflang="de" href={deUrl} />
+        <link rel="alternate" hreflang="x-default" href={enUrl} />
+      </>
+    )}
+    <meta name="theme-color" content="#070a0f" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href={interLatin} as="font" type="font/woff2" crossorigin />
+    <meta name="author" content="Mohamed Ali Charfi" />
+
+    <meta property="og:type" content="profile" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content={lang === 'de' ? 'de_DE' : 'en_US'} />
+    <meta property="profile:first_name" content="Mohamed Ali" />
+    <meta property="profile:last_name" content="Charfi" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+
+    <slot name="head" />
+
+    <!-- Mode bootstrap: runs before first paint. No JS ⇒ recruiter mode. -->
+    <script is:inline define:vars={{ redirectDe: alternates && lang === 'en' }}>
+      (function () {
+        var d = document.documentElement, m = null;
+        try {
+          if (redirectDe && !localStorage.getItem('lang')) {
+            var bl = (navigator.languages && navigator.languages[0]) || navigator.language || '';
+            if (/^de\b/i.test(bl)) { location.replace('/de/' + location.search + location.hash); return; }
+          }
+          var q = new URLSearchParams(location.search).get('view');
+          if (q === 'cv') m = 'recruiter';
+          else if (q === 'desktop') m = 'desktop';
+          else m = sessionStorage.getItem('mode');
+        } catch (e) {}
+        if (location.hash === '#cv') m = 'recruiter';
+        if (!m) m = matchMedia('(max-width: 767px)').matches ? 'recruiter' : 'desktop';
+        d.dataset.mode = m;
+      })();
+    </script>
+  </head>
+  <body>
+    <slot />
+
+    <script is:inline>
+      // Global delegated handlers (work for static Astro markup and React islands alike).
+      document.addEventListener('click', function (e) {
+        var el = e.target instanceof Element ? e.target.closest('[data-set-mode],[data-lang],[data-print]') : null;
+        if (!el) return;
+        if (el.hasAttribute('data-lang')) {
+          try { localStorage.setItem('lang', el.getAttribute('data-lang')); } catch (_) {}
+          return;
+        }
+        if (el.hasAttribute('data-print')) { window.print(); return; }
+        var mode = el.getAttribute('data-set-mode');
+        if (el.tagName === 'A') e.preventDefault();
+        document.documentElement.dataset.mode = mode;
+        try { sessionStorage.setItem('mode', mode); } catch (_) {}
+        if (location.hash === '#cv' && mode === 'desktop') history.replaceState(null, '', location.pathname + location.search);
+        window.dispatchEvent(new CustomEvent('modechange', { detail: { mode: mode, watch: el.hasAttribute('data-watch') } }));
+        var focusTarget = mode === 'recruiter' ? document.getElementById('cv') : document.querySelector('[data-dock="terminal"]');
+        if (focusTarget) focusTarget.focus({ preventScroll: mode !== 'recruiter' });
+        if (mode === 'recruiter') window.scrollTo(0, 0);
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,131 @@
+{
+  "meta": {
+    "title": "Mohamed Ali Charfi – Software Engineer (AI Agents & Full-Stack)",
+    "description": "Software engineer for AI agent environments, evaluation and full-stack development. Based in Wolfenbüttel, Germany. Watch an agent evaluate my CV — or switch to the plain recruiter view."
+  },
+  "ui": {
+    "skipToCv": "Skip to CV",
+    "recruiterMode": "Recruiter mode",
+    "desktopMode": "Agent desktop",
+    "watchAgent": "Watch the agent",
+    "print": "Print / Save as PDF",
+    "downloadCv": "Download CV (PDF, German)",
+    "latest": "Latest",
+    "openToWork": "Open to full-time roles in Germany",
+    "language": "Language",
+    "close": "Close",
+    "dock": "Applications",
+    "home": "Home",
+    "present": "present",
+    "impressum": "Imprint",
+    "privacy": "Privacy",
+    "noCookies": "No cookies. No tracking."
+  },
+  "apps": {
+    "terminal": "Terminal",
+    "experience": "Experience",
+    "browser": "Projects",
+    "settings": "Settings",
+    "mail": "Mail",
+    "grader": "Grader"
+  },
+  "experience": {
+    "heading": "Work experience",
+    "education": "Education",
+    "expand": "Show details",
+    "collapse": "Hide details",
+    "matches": "matches focus"
+  },
+  "browser": {
+    "openGithub": "Open on GitHub",
+    "noRepo": "No public repository"
+  },
+  "settings": {
+    "focus": "Focus areas",
+    "focusHint": "Toggle an area to highlight matching roles in Experience.",
+    "allSkills": "All skills",
+    "languages": "Languages",
+    "softSkills": "Soft skills",
+    "replay": "Replay agent run",
+    "areas": {
+      "ai": "AI & Agents",
+      "fullstack": "Full-Stack Web",
+      "mobile": "Mobile",
+      "devops": "DevOps & Tools",
+      "it": "IT Support"
+    }
+  },
+  "mail": {
+    "to": "To",
+    "subject": "Subject",
+    "subjectValue": "Your portfolio",
+    "body": "Message",
+    "send": "Send with your mail app",
+    "placeholder": "Write a message…",
+    "agentDraft": "Hi Dali, saw your site — are you free for a call next week?",
+    "elsewhere": "Elsewhere"
+  },
+  "agent": {
+    "panel": "Agent trajectory",
+    "task": "Task",
+    "taskText": "Evaluate candidate Mohamed Ali Charfi for a software / AI engineering role.",
+    "policy": "policy: scripted (it's a portfolio)",
+    "running": "running",
+    "stopped": "control handed to you",
+    "done": "episode complete",
+    "idle": "idle",
+    "idleHint": "No run yet. Press Replay to watch an agent evaluate this CV in ~20 seconds — or just explore the desktop yourself.",
+    "skip": "Skip",
+    "replay": "Replay",
+    "download": "download trajectory.jsonl",
+    "handover": "You're in control. Click around — everything is real.",
+    "step": "step",
+    "thoughts": {
+      "observe": "Observe the initial desktop.",
+      "openTerminal": "Open Terminal to identify the candidate.",
+      "typeWhoami": "Query identity.",
+      "enter": "Execute.",
+      "observe2": "Identity confirmed. Check work history next.",
+      "openExperience": "Open Experience.",
+      "expandLatest": "Expand the most recent role.",
+      "scroll": "Read responsibilities.",
+      "openSettings": "Open Settings to filter by focus area.",
+      "toggleAi": "Enable AI & Agents.",
+      "toggleFullstack": "Enable Full-Stack Web.",
+      "observe3": "Both areas match recent roles.",
+      "openMail": "Open Mail to contact the candidate.",
+      "focusBody": "Focus the message field.",
+      "typeMail": "Draft a message.",
+      "finish": "Task complete. Submit for grading."
+    }
+  },
+  "grader": {
+    "title": "Grader · rubric v1",
+    "criteria": [
+      { "label": "Agent environments & graders (RLVR / RLHF)", "score": 0.98 },
+      { "label": "Full-stack delivery (Spring Boot · Angular · Node.js)", "score": 0.95 },
+      { "label": "Mobile (Flutter, Android & iOS)", "score": 0.93 },
+      { "label": "Languages (AR · EN · FR · DE ↑)", "score": 0.90 }
+    ],
+    "reward": "reward",
+    "verdict": "verdict",
+    "hire": "HIRE",
+    "joke": "Note: the candidate also wrote this grader. Audit result: deterministic, reproducible, only mildly flattering.",
+    "cta": "Get in touch"
+  },
+  "terminal": {
+    "welcome": "dali.os terminal — type `help` to list commands.",
+    "help": "Available commands:",
+    "commands": {
+      "help": "list commands",
+      "whoami": "who is this?",
+      "skills": "skills by group",
+      "contact": "how to reach me",
+      "cat cv": "summary + CV download",
+      "lang de|en": "switch language"
+    },
+    "notFound": "command not found",
+    "tryHelp": "Try `help`.",
+    "label": "Terminal input"
+  }
+}

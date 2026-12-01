@@ -1,0 +1,199 @@
+---
+import { Image } from 'astro:assets';
+import photo from '../assets/images/photo-cv.jpg';
+import { CV_PDF, formatRange, getContent, type Lang } from '../lib/content';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const { profile: p, t } = getContent(lang);
+const fr = (s: string, e?: string) => formatRange(s, e, lang, t.ui.present);
+const h = lang === 'de'
+  ? { profile: 'Profil', exp: 'Berufserfahrung', edu: 'Ausbildung', skills: 'Kenntnisse', langs: 'Sprachen', soft: 'Soziale Kompetenzen', contact: 'Kontakt', projects: 'Projekte' }
+  : { profile: 'Profile', exp: 'Experience', edu: 'Education', skills: 'Skills', langs: 'Languages', soft: 'Soft skills', contact: 'Contact', projects: 'Projects' };
+const tel = p.phone.replace(/\s/g, '');
+---
+
+<div class="recruiter-root">
+  <div class="cv-toolbar" role="toolbar" aria-label={t.ui.recruiterMode}>
+    <button type="button" class="btn btn-primary" data-set-mode="desktop" data-watch>▶ {t.ui.watchAgent}</button>
+    <button type="button" class="btn btn-ghost" data-print>{t.ui.print}</button>
+    <a class="btn btn-ghost" href={CV_PDF} download>{t.ui.downloadCv}</a>
+    <nav aria-label={t.ui.language} class="ml-auto flex text-xs">
+      <a href="/?view=cv" hreflang="en" lang="en" data-lang="en" aria-current={lang === 'en' ? 'true' : undefined} class="lang-link">EN</a>
+      <a href="/de/?view=cv" hreflang="de" lang="de" data-lang="de" aria-current={lang === 'de' ? 'true' : undefined} class="lang-link">DE</a>
+    </nav>
+  </div>
+
+  <main id="cv" class="cv" tabindex="-1">
+    <header class="cv-header">
+      <Image src={photo} alt={p.name} width={240} height={320} class="cv-photo" loading="eager" />
+      <div class="min-w-0">
+        <h1 class="cv-name">{p.name}</h1>
+        <p class="cv-title">{p.title}</p>
+        <p class="cv-sub">{p.degreeNote}</p>
+        <ul class="cv-contact" aria-label={h.contact}>
+          <li>{p.location}</li>
+          <li><a href={`mailto:${p.email}`}>{p.email}</a></li>
+          <li><a href={`tel:${tel}`}>{p.phone}</a></li>
+          <li><a href={p.links.linkedin}>linkedin.com/in/charfi-med-ali</a></li>
+          <li><a href={p.links.github}>github.com/charfidali</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <div class="cv-grid">
+      <div class="cv-main">
+        <section aria-labelledby="cv-profile">
+          <h2 id="cv-profile" class="cv-h">{h.profile}</h2>
+          <p class="cv-summary">{p.summary}</p>
+        </section>
+
+        <section aria-labelledby="cv-exp">
+          <h2 id="cv-exp" class="cv-h">{h.exp}</h2>
+          <ol class="cv-list">
+            {p.experience.map((e) => (
+              <li class="cv-item">
+                <div class="cv-item-head">
+                  <h3 class="cv-role">{e.role}</h3>
+                  <span class="cv-date">{fr(e.start, e.end)}</span>
+                </div>
+                <p class="cv-org">{e.company} · {e.location}</p>
+                {'context' in e && e.context && <p class="cv-context">{e.context}</p>}
+                <ul class="cv-bullets">
+                  {e.highlights.map((x) => <li>{x}</li>)}
+                </ul>
+              </li>
+            ))}
+          </ol>
+        </section>
+      </div>
+
+      <aside class="cv-side">
+        <section aria-labelledby="cv-edu">
+          <h2 id="cv-edu" class="cv-h">{h.edu}</h2>
+          <ol class="cv-list">
+            {p.education.map((ed) => (
+              <li class="cv-item">
+                <span class="cv-date">{fr(ed.start, ed.end)}</span>
+                <h3 class="cv-role">{ed.degree}</h3>
+                <p class="cv-org">{ed.school}, {ed.location}</p>
+                {'note' in ed && ed.note && <p class="cv-note">{ed.note}</p>}
+              </li>
+            ))}
+          </ol>
+        </section>
+
+        <section aria-labelledby="cv-skills">
+          <h2 id="cv-skills" class="cv-h">{h.skills}</h2>
+          <dl class="cv-skills">
+            {Object.entries(p.skills).map(([g, items]) => (
+              <div>
+                <dt>{g}</dt>
+                <dd>{items.join(' · ')}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+
+        <section aria-labelledby="cv-langs">
+          <h2 id="cv-langs" class="cv-h">{h.langs}</h2>
+          <dl class="cv-langs">
+            {p.languages.map((l) => (
+              <div><dt>{l.name}</dt><dd>{l.level}</dd></div>
+            ))}
+          </dl>
+        </section>
+
+        <section aria-labelledby="cv-soft">
+          <h2 id="cv-soft" class="cv-h">{h.soft}</h2>
+          <p class="cv-small">{p.softSkills.join(' · ')}</p>
+        </section>
+
+        <section aria-labelledby="cv-proj" class="cv-noprint">
+          <h2 id="cv-proj" class="cv-h">{h.projects}</h2>
+          <ul class="cv-small space-y-1">
+            {p.projects.map((pr) => (
+              <li>
+                {'url' in pr && pr.url ? <a href={pr.url}>{pr.name}</a> : pr.name}
+                <span class="cv-muted"> — {pr.category}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      </aside>
+    </div>
+
+    <footer class="cv-footer cv-noprint">
+      {t.ui.noCookies} · <a href="/impressum/">{t.ui.impressum}</a> · <a href="/datenschutz/">{t.ui.privacy}</a>
+    </footer>
+  </main>
+</div>
+
+<style is:global>
+  @reference "../styles/global.css";
+  .recruiter-root { @apply min-h-screen px-3 py-4 sm:px-6 sm:py-8; background: radial-gradient(900px 500px at 50% -10%, rgb(79 209 197 / .12), transparent 70%), #070a0f; }
+  .cv-toolbar { @apply mx-auto mb-4 flex max-w-[900px] flex-wrap items-center gap-2; }
+  .cv {
+    @apply mx-auto max-w-[900px] rounded-2xl bg-[#fbfaf7] p-6 text-[#1b1f24] shadow-2xl sm:p-10;
+    color-scheme: light;
+  }
+  .cv:focus { outline: none; }
+  .cv a { @apply text-[#1b1f24] underline decoration-[#1b1f24]/25 underline-offset-2 hover:decoration-[var(--color-accent-ink)]; }
+  .cv-header { @apply flex flex-col items-start gap-5 border-b border-[#1b1f24]/10 pb-6 sm:flex-row sm:items-center; }
+  .cv-photo { @apply h-[128px] w-[96px] shrink-0 rounded-xl object-cover object-top; }
+  .cv-name { @apply text-3xl font-semibold tracking-tight sm:text-4xl; }
+  .cv-title { @apply mt-1 text-base font-medium text-[var(--color-accent-ink)] sm:text-lg; }
+  .cv-sub { @apply mt-0.5 text-sm text-[#1b1f24]/65; }
+  .cv-contact { @apply mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm text-[#1b1f24]/80; }
+  .cv-grid { @apply mt-6 grid gap-8 md:grid-cols-[1fr_270px]; }
+  .cv-main, .cv-side { @apply flex min-w-0 flex-col gap-6; }
+  .cv-h { @apply mb-3 border-b border-[#1b1f24]/10 pb-1 text-xs font-semibold uppercase tracking-[0.16em] text-[var(--color-accent-ink)]; }
+  .cv-summary { @apply text-[15px] leading-relaxed text-[#1b1f24]/85; }
+  .cv-list { @apply flex flex-col gap-5; }
+  .cv-item-head { @apply flex flex-wrap items-baseline justify-between gap-x-3; }
+  .cv-role { @apply text-[15px] font-semibold leading-snug; }
+  .cv-date { @apply whitespace-nowrap font-mono text-xs text-[#1b1f24]/75; }
+  .cv-org { @apply text-sm text-[#1b1f24]/70; }
+  .cv-context { @apply mt-1 text-sm italic text-[#1b1f24]/65; }
+  .cv-note { @apply mt-1 text-sm text-[var(--color-accent-ink)]; }
+  .cv-bullets { @apply mt-2 flex list-disc flex-col gap-1 pl-5 text-sm leading-relaxed text-[#1b1f24]/85 marker:text-[var(--color-accent-ink)]; }
+  .cv-skills > div { @apply mb-2; }
+  .cv-skills dt, .cv-langs dt { @apply text-xs font-semibold text-[#1b1f24]/80; }
+  .cv-skills dd { @apply text-sm text-[#1b1f24]/75; }
+  .cv-langs > div { @apply mb-1.5; }
+  .cv-langs dd { @apply text-sm text-[#1b1f24]/70; }
+  .cv-small { @apply text-sm text-[#1b1f24]/80; }
+  .cv-muted { @apply text-[#1b1f24]/70; }
+  .cv-footer { @apply mt-8 border-t border-[#1b1f24]/10 pt-4 text-xs text-[#1b1f24]/70; }
+
+  .skip-link { @apply fixed left-3 top-3 z-[200] -translate-y-24 rounded-lg bg-accent px-3 py-2 text-sm font-medium text-[#062925] focus:translate-y-0; }
+
+  @media print {
+    @page { size: A4; margin: 9mm 10mm; }
+    :root { color-scheme: light; }
+    html, body { background: #fff !important; }
+    .desktop-root, .cv-toolbar, .cv-noprint, .skip-link { display: none !important; }
+    .recruiter-root { display: block !important; padding: 0 !important; background: none !important; min-height: 0 !important; }
+    .cv { max-width: none; padding: 0; border-radius: 0; box-shadow: none; background: #fff; font-size: 7.8pt; }
+    .cv a { text-decoration: none; }
+    .cv-header { gap: 12px; padding-bottom: 6px; flex-direction: row; align-items: center; }
+    .cv-photo { width: 54px; height: 72px; border-radius: 6px; }
+    .cv-name { font-size: 17pt; line-height: 1.1; }
+    .cv-title { font-size: 9.5pt; margin-top: 1px; }
+    .cv-sub, .cv-contact { font-size: 7.6pt; margin-top: 1px; }
+    .cv-contact { column-gap: 10px; }
+    .cv-grid { grid-template-columns: 1fr 172px; gap: 14px; margin-top: 8px; }
+    .cv-main, .cv-side { gap: 8px; }
+    .cv-list { gap: 5px; }
+    .cv-h { font-size: 7pt; margin-bottom: 4px; padding-bottom: 1px; }
+    .cv-summary, .cv-bullets, .cv-small, .cv-skills dd, .cv-langs dd, .cv-org, .cv-context, .cv-note { font-size: 7.6pt; line-height: 1.28; }
+    .cv-role { font-size: 8.3pt; }
+    .cv-date { font-size: 7pt; }
+    .cv-bullets { margin-top: 1px; gap: 0; padding-left: 12px; }
+    .cv-context { margin-top: 0; }
+    .cv-skills > div { margin-bottom: 2px; }
+    .cv-skills dt, .cv-langs dt { font-size: 7.2pt; }
+    .cv-langs > div { margin-bottom: 1px; }
+    .cv-item { break-inside: avoid; }
+  }
+</style>
