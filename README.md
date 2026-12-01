@@ -8,7 +8,7 @@ recruiter view that prints as a one-page CV. EN at `/`, DE at `/de/`.
 - `content/profile.json` (English) and `content/profile.de.json` (German) — keep facts identical.
 - UI strings: `src/i18n/en.json`, `src/i18n/de.json`.
 - Agent script: `src/agent/script.ts` (also generates `/trajectory.jsonl`).
-- CV PDF: `public/assets/Mohamed_Ali_Charfi_Lebenslauf.pdf`.
+- CV PDFs: `public/assets/Mohamed_Ali_Charfi_CV_EN.pdf` (English pages) and `public/assets/Mohamed_Ali_Charfi_Lebenslauf.pdf` (German pages).
 
 ## Develop
 ```sh

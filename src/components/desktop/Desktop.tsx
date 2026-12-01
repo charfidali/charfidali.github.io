@@ -98,7 +98,7 @@ export default function Desktop({ lang, profile, t, images }: Props) {
                   </p>
                   <div className="mt-4 flex flex-wrap gap-2">
                     <button type="button" data-set-mode="recruiter" className="btn btn-primary">{t.ui.recruiterMode}</button>
-                    <a href={CV_PDF} download className="btn btn-ghost">{t.ui.downloadCv}</a>
+                    <a href={CV_PDF[lang]} download className="btn btn-ghost">{t.ui.downloadCv}</a>
                   </div>
                   <p className="mt-4 text-[11px] text-white/60">
                     {t.ui.noCookies} · <a className="underline hover:text-white" href={lang === 'de' ? '/datenschutz/' : '/privacy/'}>{t.ui.privacy}</a>

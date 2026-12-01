@@ -154,7 +154,7 @@ export function Terminal() {
         return (
           <div className="my-1">
             <p className="text-white/80 whitespace-normal">{profile.summary}</p>
-            <a className="term-link" href={CV_PDF} download>→ {t.ui.downloadCv}</a>
+            <a className="term-link" href={CV_PDF[lang]} download>→ {t.ui.downloadCv}</a>
           </div>
         );
     }

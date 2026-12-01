@@ -34,7 +34,10 @@ export function getContent(lang: Lang) {
   return { profile: profiles[lang], t: strings[lang] };
 }
 
-export const CV_PDF = '/assets/Mohamed_Ali_Charfi_Lebenslauf.pdf';
+export const CV_PDF: Record<Lang, string> = {
+  en: '/assets/Mohamed_Ali_Charfi_CV_EN.pdf',
+  de: '/assets/Mohamed_Ali_Charfi_Lebenslauf.pdf',
+};
 
 const MONTHS: Record<Lang, string[]> = {
   en: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],

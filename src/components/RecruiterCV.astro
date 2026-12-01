@@ -17,7 +17,7 @@ const tel = p.phone.replace(/\s/g, '');
   <div class="cv-toolbar" role="toolbar" aria-label={t.ui.recruiterMode}>
     <button type="button" class="btn btn-primary" data-set-mode="desktop" data-watch>▶ {t.ui.watchAgent}</button>
     <button type="button" class="btn btn-ghost" data-print>{t.ui.print}</button>
-    <a class="btn btn-ghost" href={CV_PDF} download>{t.ui.downloadCv}</a>
+    <a class="btn btn-ghost" href={CV_PDF[lang]} download>{t.ui.downloadCv}</a>
     <nav aria-label={t.ui.language} class="ml-auto flex text-xs">
       <a href="/?view=cv" hreflang="en" lang="en" data-lang="en" aria-current={lang === 'en' ? 'true' : undefined} class="lang-link">EN</a>
       <a href="/de/?view=cv" hreflang="de" lang="de" data-lang="de" aria-current={lang === 'de' ? 'true' : undefined} class="lang-link">DE</a>

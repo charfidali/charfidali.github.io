@@ -2,7 +2,7 @@ import { useDesktop } from '../context';
 import { CV_PDF } from '../../../lib/content';
 
 export function Mail() {
-  const { state, dispatch, t, profile, images } = useDesktop();
+  const { state, dispatch, t, profile, images, lang } = useDesktop();
   const href = `mailto:${profile.email}?subject=${encodeURIComponent(t.mail.subjectValue)}&body=${encodeURIComponent(state.mailBody)}`;
 
   return (
@@ -39,7 +39,7 @@ export function Mail() {
 
       <div className="flex flex-wrap gap-2">
         <a href={href} className="btn btn-primary">{t.mail.send}</a>
-        <a href={CV_PDF} download className="btn btn-ghost">{t.ui.downloadCv}</a>
+        <a href={CV_PDF[lang]} download className="btn btn-ghost">{t.ui.downloadCv}</a>
       </div>
 
       <div className="mt-auto">
