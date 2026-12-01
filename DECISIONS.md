@@ -28,8 +28,7 @@ Choices made while building autonomously, with the reason. Revisit any of them f
 9. **Grader score is a joke, not a claim.** Criteria are named after real CV facts; the
    numbers are playful and average to 0.94 as requested.
 10. **Google Analytics removed.** No cookies, no tracking (non-negotiable).
-11. **Impressum / Datenschutz are placeholders marked TODO.** The street address required
-    for an Impressum is not published automatically — the owner must decide.
+11. **No Impressum (owner decision, 2026-12-01).** Datenschutz stays as a placeholder marked TODO.
 12. **GitHub Pages via Actions.** The Pages source must be switched from "Deploy from a
     branch" to "GitHub Actions" in repo settings — not done automatically because it would
     take the live site down before this PR is merged. Listed in the PR checklist.

@@ -1,6 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /impressum/
 Disallow: /datenschutz/
 
 Sitemap: https://charfidali.github.io/sitemap.xml
