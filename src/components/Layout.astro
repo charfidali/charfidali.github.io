@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import type { Lang } from '../lib/content';
+import interLatin from '@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url';
 
 interface Props {
   lang: Lang;
@@ -39,6 +40,7 @@ const ogImage = new URL(`/og-${lang}.png`, site).href;
     )}
     <meta name="theme-color" content="#070a0f" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href={interLatin} as="font" type="font/woff2" crossorigin />
     <meta name="author" content="Mohamed Ali Charfi" />
 
     <meta property="og:type" content="profile" />

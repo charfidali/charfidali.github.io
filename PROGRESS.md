@@ -30,8 +30,18 @@ Playwright's bundled browser isn't installed) to get screenshots in `shots/`.
 - `scripts/check.mjs`: 28 interaction/a11y checks (terminal, i18n, keyboard, drag,
   focus areas, skip link, run interruption, JSONL, legal pages, no cookies) — all pass.
 
-## Phase 4 – mobile, perf, SEO, deploy
-- (pending)
+## Phase 4 – mobile, perf, SEO, deploy ✅
+- Mobile (<768 px): recruiter mode by default with "Watch the agent"; agent view is a phone
+  home screen with full-screen apps, a dock and a compact trajectory strip.
+- SEO: title/description per language, canonical, hreflang, JSON-LD Person, OG/Twitter
+  images (`public/og-{en,de}.png`, regenerate with `node scripts/og.mjs`), sitemap.xml,
+  robots.txt, 404 page. Inter is preloaded (fixed a 0.15 CLS on mobile).
+- Lighthouse (local preview): 97–100 performance, 100 a11y / best practices / SEO on all
+  measured views.
+- Deploy: `.github/workflows/deploy.yml` builds on every push/PR, deploys `master` to
+  GitHub Pages; PRs get the built site as a downloadable artifact.
 
-## Known issues
-- none open
+## Known issues / follow-ups
+- Pages source must be switched to "GitHub Actions" in repo settings (see PR checklist).
+- Impressum/Datenschutz are TODO placeholders – owner must complete them.
+- Playwright scripts use `CHROME_PATH` when the matching browser build isn't installed.

@@ -100,7 +100,7 @@ export default function Desktop({ lang, profile, t, images }: Props) {
                     <button type="button" data-set-mode="recruiter" className="btn btn-primary">{t.ui.recruiterMode}</button>
                     <a href={CV_PDF} download className="btn btn-ghost">{t.ui.downloadCv}</a>
                   </div>
-                  <p className="mt-4 text-[11px] text-white/45">
+                  <p className="mt-4 text-[11px] text-white/60">
                     {t.ui.noCookies} · <a className="underline hover:text-white" href="/impressum/">{t.ui.impressum}</a> ·{' '}
                     <a className="underline hover:text-white" href="/datenschutz/">{t.ui.privacy}</a>
                   </p>
