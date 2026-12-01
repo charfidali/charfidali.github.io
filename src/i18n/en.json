@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Mohamed Ali Charfi – Software Engineer (AI Agents & Full-Stack)",
+    "title": "Mohamed Ali Charfi – Software Engineer for AI Agents & Full-Stack",
     "description": "Software engineer for AI agent environments, evaluation and full-stack development. Based in Wolfenbüttel, Germany. Watch an agent evaluate my CV — or switch to the plain recruiter view."
   },
   "ui": {
@@ -9,7 +9,7 @@
     "desktopMode": "Agent desktop",
     "watchAgent": "Watch the agent",
     "print": "Print / Save as PDF",
-    "downloadCv": "Download CV (PDF, German)",
+    "downloadCv": "Download CV – German PDF",
     "latest": "Latest",
     "openToWork": "Open to full-time roles in Germany",
     "language": "Language",
@@ -67,7 +67,7 @@
     "panel": "Agent trajectory",
     "task": "Task",
     "taskText": "Evaluate candidate Mohamed Ali Charfi for a software / AI engineering role.",
-    "policy": "policy: scripted (it's a portfolio)",
+    "policy": "policy: scripted – it's a portfolio",
     "running": "running",
     "stopped": "control handed to you",
     "done": "episode complete",
@@ -100,10 +100,10 @@
   "grader": {
     "title": "Grader · rubric v1",
     "criteria": [
-      { "label": "Agent environments & graders (RLVR / RLHF)", "score": 0.98 },
-      { "label": "Full-stack delivery (Spring Boot · Angular · Node.js)", "score": 0.95 },
-      { "label": "Mobile (Flutter, Android & iOS)", "score": 0.93 },
-      { "label": "Languages (AR · EN · FR · DE ↑)", "score": 0.90 }
+      { "label": "Agent environments & graders · RLVR, RLHF", "score": 0.98 },
+      { "label": "Full-stack delivery · Spring Boot, Angular, Node.js", "score": 0.95 },
+      { "label": "Mobile · Flutter for Android & iOS", "score": 0.93 },
+      { "label": "Languages · AR, EN, FR, DE ↑", "score": 0.90 }
     ],
     "reward": "reward",
     "verdict": "verdict",

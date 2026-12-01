@@ -88,7 +88,7 @@ const rows = jsonl.trim().split('\n').map((l) => JSON.parse(l));
 ok('trajectory.jsonl valid', rows[0].type === 'episode' && rows.at(-1).reward === 0.94 && rows.length === 18, `${rows.length} rows`);
 
 // Legal pages
-for (const path of ['/datenschutz/']) ok(`legal ${path}`, (await fetch(base + path)).status === 200);
+for (const path of ['/datenschutz/', '/privacy/']) ok(`legal ${path}`, (await fetch(base + path)).status === 200);
 
 ok('no console errors', errors.length === 0, errors.join(' | '));
 await browser.close();

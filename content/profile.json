@@ -10,21 +10,21 @@
     "github": "https://github.com/charfidali",
     "linkedin": "https://www.linkedin.com/in/charfi-med-ali-60b3ba201/"
   },
-  "summary": "Software engineer with a Master's-level degree in Computer Science (ZAB-recognised) and professional experience in full-stack, web and mobile development. Most recently working at the intersection of software engineering and AI: building reinforcement-learning environments and evaluation systems for computer-use agents at frontier AI labs. Strengths: structured debugging, clean and maintainable code, and getting productive fast in new technologies. Looking for a permanent role as a software engineer or AI engineer in Germany.",
+  "summary": "Software engineer with a Master's-level degree in Computer Science, recognised by the German ZAB, and professional experience in full-stack, web and mobile development. Most recently working at the intersection of software engineering and AI: building reinforcement-learning environments and evaluation systems for computer-use agents at frontier AI labs. Strengths: structured debugging, clean and maintainable code, and getting productive fast in new technologies. Looking for a permanent role as a software engineer or AI engineer in Germany.",
   "experience": [
     {
       "role": "AI Environment & Evaluation Engineer",
       "company": "Originator AI",
-      "location": "Remote (Paris, France)",
+      "location": "Remote · Paris, France",
       "start": "2025-08",
       "end": "2026-10",
       "context": "Reinforcement-learning and computer-use project for leading frontier AI labs: environments in which AI agents operate real software and learn from it.",
       "highlights": [
         "Built realistic RL environments and tasks on top of open-source software, web-application clones and turn-based games for training and evaluating computer-use agents.",
-        "Designed turn-based game environments (rules, game state, move order, win conditions) to evaluate strategic planning and multi-step decision-making.",
+        "Designed turn-based game environments with rules, game state, move order and win conditions to evaluate strategic planning and multi-step decision-making.",
         "Developed verifiable reward functions and automated graders for RLVR, and produced rating and preference data for RLHF; shipped task packages with seed data and reproducible Docker environments.",
         "Analysed agent trajectories and failed runs to separate genuine model errors from defects in tasks, graders or environments.",
-        "Debugged and fixed clones, games and open-source apps (incl. Wiki.js, Mattermost, Taiga); integrated them into MCP-based agent pipelines.",
+        "Debugged and fixed clones, games and open-source apps such as Wiki.js, Mattermost and Taiga; integrated them into MCP-based agent pipelines.",
         "Used Claude Code daily to accelerate development, testing and evaluation."
       ],
       "skills": ["Reinforcement Learning", "RLHF", "RLVR", "Computer Use", "AI Agent Evaluation", "Grader Design", "Docker", "MCP", "Claude Code", "Git", "Debugging"]
@@ -51,7 +51,7 @@
       "end": "2024-10",
       "context": "Graduation project: design and development of a mobile learning app with Flutter.",
       "highlights": [
-        "Built a cross-platform learning app (Android & iOS) with Flutter and Dart, from requirements analysis to finished product.",
+        "Built a cross-platform Android and iOS learning app with Flutter and Dart, from requirements analysis to finished product.",
         "Implemented sign-up and authentication, course and lesson management, interactive quizzes and learning-progress tracking.",
         "Connected the app to a backend via REST APIs and designed an intuitive, responsive UI.",
         "UML modelling, Scrum, functional testing and bug fixing; documented and defended the project before the examination board."
@@ -77,25 +77,25 @@
       "start": "2021-02",
       "end": "2021-06",
       "highlights": [
-        "Supported the IT department of an industrial company (cement production): installation, configuration and maintenance of workstations, printers and peripherals.",
+        "Supported the IT department of an industrial cement manufacturer: installation, configuration and maintenance of workstations, printers and peripherals.",
         "Set up operating systems and standard software; managed user accounts and access rights.",
         "Helped operate and monitor the local network; diagnosed network and connectivity issues.",
         "Provided technical support to staff across departments and documented incidents and fixes."
       ],
-      "skills": ["IT Support", "Hardware & Maintenance", "Windows", "Networking (LAN, TCP/IP)", "User Management", "Documentation"]
+      "skills": ["IT Support", "Hardware & Maintenance", "Windows", "LAN & TCP/IP Networking", "User Management", "Documentation"]
     }
   ],
   "education": [
     {
-      "degree": "Diplôme National d'Ingénieur – Computer Science (Software Engineering)",
-      "school": "ESPRIT – École Supérieure Privée d'Ingénierie et de Technologies",
+      "degree": "Engineering Degree in Computer Science – Software Engineering",
+      "school": "ESPRIT School of Engineering",
       "location": "Ariana, Tunisia",
       "start": "2021-09",
       "end": "2024-06",
-      "note": "Recognised by the German ZAB (2026) as equivalent to a German Master's-level university degree."
+      "note": "Recognised by the German ZAB in 2026 as equivalent to a German Master's-level university degree."
     },
     {
-      "degree": "Licence Fondamentale – Computer Science (Bachelor)",
+      "degree": "Bachelor's Degree in Computer Science",
       "school": "Faculty of Sciences of Bizerte",
       "location": "Bizerte, Tunisia",
       "start": "2018-09",
@@ -104,8 +104,8 @@
   ],
   "languages": [
     { "name": "Arabic", "level": "Native" },
-    { "name": "English", "level": "Fluent (professional)" },
-    { "name": "French", "level": "Fluent (professional)" },
+    { "name": "English", "level": "Fluent – professional working proficiency" },
+    { "name": "French", "level": "Fluent – professional working proficiency" },
     { "name": "German", "level": "Good basic knowledge – actively improving" }
   ],
   "skills": {

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Mohamed Ali Charfi – Software Engineer (KI-Agenten & Full-Stack)",
+    "title": "Mohamed Ali Charfi – Software Engineer für KI-Agenten & Full-Stack",
     "description": "Software Engineer für KI-Agenten-Umgebungen, Evaluierung und Full-Stack-Entwicklung. Wohnhaft in Wolfenbüttel. Sehen Sie zu, wie ein Agent meinen Lebenslauf bewertet – oder wechseln Sie in die klassische Ansicht."
   },
   "ui": {
@@ -9,7 +9,7 @@
     "desktopMode": "Agenten-Desktop",
     "watchAgent": "Agent ansehen",
     "print": "Drucken / Als PDF speichern",
-    "downloadCv": "Lebenslauf herunterladen (PDF)",
+    "downloadCv": "Lebenslauf herunterladen – PDF",
     "latest": "Zuletzt",
     "openToWork": "Offen für Festanstellungen in Deutschland",
     "language": "Sprache",
@@ -67,7 +67,7 @@
     "panel": "Agenten-Trajektorie",
     "task": "Aufgabe",
     "taskText": "Kandidat Mohamed Ali Charfi für eine Software-/KI-Engineering-Stelle bewerten.",
-    "policy": "Policy: geskriptet (es ist ein Portfolio)",
+    "policy": "Policy: geskriptet – es ist ein Portfolio",
     "running": "läuft",
     "stopped": "Steuerung an Sie übergeben",
     "done": "Episode abgeschlossen",
@@ -100,10 +100,10 @@
   "grader": {
     "title": "Grader · Rubrik v1",
     "criteria": [
-      { "label": "Agenten-Umgebungen & Graders (RLVR / RLHF)", "score": 0.98 },
-      { "label": "Full-Stack-Umsetzung (Spring Boot · Angular · Node.js)", "score": 0.95 },
-      { "label": "Mobile (Flutter, Android & iOS)", "score": 0.93 },
-      { "label": "Sprachen (AR · EN · FR · DE ↑)", "score": 0.90 }
+      { "label": "Agenten-Umgebungen & Graders · RLVR, RLHF", "score": 0.98 },
+      { "label": "Full-Stack-Umsetzung · Spring Boot, Angular, Node.js", "score": 0.95 },
+      { "label": "Mobile · Flutter für Android & iOS", "score": 0.93 },
+      { "label": "Sprachen · AR, EN, FR, DE ↑", "score": 0.90 }
     ],
     "reward": "Reward",
     "verdict": "Urteil",

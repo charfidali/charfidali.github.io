@@ -1,11 +1,11 @@
 ---
 import Layout from './Layout.astro';
-interface Props { title: string }
-const { title } = Astro.props;
+interface Props { title: string; lang?: 'en' | 'de' }
+const { title, lang = 'de' } = Astro.props;
 ---
-<Layout lang="de" title={`${title} – Mohamed Ali Charfi`} description={title} path={Astro.url.pathname} noindex>
+<Layout lang={lang} title={`${title} – Mohamed Ali Charfi`} description={title} path={Astro.url.pathname} noindex>
   <main class="mx-auto max-w-2xl px-5 py-12 text-white/85">
-    <p class="mb-8"><a href="/" class="link">← Mohamed Ali Charfi</a></p>
+    <p class="mb-8"><a href={lang === 'de' ? '/de/' : '/'} class="link">← Mohamed Ali Charfi</a></p>
     <h1 class="text-3xl font-semibold text-white">{title}</h1>
     <div class="legal mt-6 space-y-4 text-[15px] leading-relaxed"><slot /></div>
   </main>

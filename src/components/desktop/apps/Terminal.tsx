@@ -127,7 +127,7 @@ export function Terminal() {
             <div className="text-white/65">📍 {profile.location}</div>
             <div className="mt-1">
               <span className="text-white/55">{t.ui.latest}: </span>
-              {r.role} · {r.company} <span className="text-white/55">({formatRange(r.start, r.end, lang, t.ui.present)})</span>
+              {r.role} · {r.company} <span className="text-white/55">· {formatRange(r.start, r.end, lang, t.ui.present)}</span>
             </div>
           </div>
         );

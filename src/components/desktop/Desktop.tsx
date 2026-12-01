@@ -91,7 +91,7 @@ export default function Desktop({ lang, profile, t, images }: Props) {
                   <p className="hero-title">{profile.title}</p>
                   <p className="hero-meta">
                     <span className="text-white/50">{t.ui.latest}:</span> {r.role} · {r.company}{' '}
-                    <span className="text-white/50">({formatRange(r.start, r.end, lang, t.ui.present)})</span>
+                    <span className="text-white/50">· {formatRange(r.start, r.end, lang, t.ui.present)}</span>
                   </p>
                   <p className="hero-meta">
                     {profile.location} · <span className="text-accent">{t.ui.openToWork}</span>
@@ -101,7 +101,7 @@ export default function Desktop({ lang, profile, t, images }: Props) {
                     <a href={CV_PDF} download className="btn btn-ghost">{t.ui.downloadCv}</a>
                   </div>
                   <p className="mt-4 text-[11px] text-white/60">
-                    {t.ui.noCookies} · <a className="underline hover:text-white" href="/datenschutz/">{t.ui.privacy}</a>
+                    {t.ui.noCookies} · <a className="underline hover:text-white" href={lang === 'de' ? '/datenschutz/' : '/privacy/'}>{t.ui.privacy}</a>
                   </p>
                 </div>
               </section>
