@@ -1,0 +1,45 @@
+---
+import { getImage } from 'astro:assets';
+import Layout from './Layout.astro';
+import RecruiterCV from './RecruiterCV.astro';
+import Desktop from './desktop/Desktop';
+import { getContent, type Lang } from '../lib/content';
+import avatar from '../assets/images/avatar.jpg';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const { profile, t } = getContent(lang);
+
+// Optimised images for the React island (it can't use <Image> directly).
+const projectFiles = import.meta.glob<{ default: ImageMetadata }>('../assets/images/*.{jpg,png}', { eager: true });
+const projects: Record<string, string> = {};
+for (const pr of profile.projects) {
+  const mod = projectFiles[`../assets/${pr.image}`];
+  if (mod) projects[pr.image] = (await getImage({ src: mod.default, width: 880, format: 'webp' })).src;
+}
+const avatarSrc = (await getImage({ src: avatar, width: 176, height: 176, format: 'webp' })).src;
+const images = { avatar: avatarSrc, projects };
+---
+
+<Layout lang={lang} title={t.meta.title} description={t.meta.description} path="/" alternates>
+  <Fragment slot="head">
+    <link rel="preload" as="image" href={avatarSrc} />
+    <script type="application/ld+json" set:html={JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'Person',
+      name: profile.name,
+      jobTitle: profile.title,
+      email: `mailto:${profile.email}`,
+      address: { '@type': 'PostalAddress', addressLocality: 'Wolfenbüttel', addressCountry: 'DE' },
+      alumniOf: profile.education.map((e) => ({ '@type': 'CollegeOrUniversity', name: e.school })),
+      knowsLanguage: ['ar', 'en', 'fr', 'de'],
+      sameAs: [profile.links.github, profile.links.linkedin],
+      url: Astro.site?.href,
+    })} />
+  </Fragment>
+  <a href="#cv" class="skip-link" data-set-mode="recruiter">{t.ui.skipToCv}</a>
+  <div class="desktop-root">
+    <Desktop client:load lang={lang} profile={profile} t={t} images={images} />
+  </div>
+  <RecruiterCV lang={lang} />
+</Layout>
