@@ -24,7 +24,7 @@
     "typescript": "^6.0.3"
   },
   "devDependencies": {
-    "lighthouse": "^12.8.2",
+    "lighthouse": "^13.6.0",
     "playwright": "^1.65.1"
   }
 }
