@@ -1,0 +1,148 @@
+{
+  "name": "Mohamed Ali Charfi",
+  "shortName": "Dali Charfi",
+  "title": "Software Engineer – KI-Agenten & Full-Stack-Entwicklung",
+  "degreeNote": "Hochschulabschluss in Informatik · ZAB-bewertet: Master-Ebene",
+  "location": "Wolfenbüttel, Deutschland",
+  "email": "dalicharfi8@gmail.com",
+  "phone": "+49 177 2118613",
+  "links": {
+    "github": "https://github.com/charfidali",
+    "linkedin": "https://www.linkedin.com/in/charfi-med-ali-60b3ba201/"
+  },
+  "summary": "Software Engineer mit Hochschulabschluss in Informatik auf Master-Ebene (ZAB-bewertet) und Berufserfahrung in der Full-Stack-, Web- und Mobile-Entwicklung. Zuletzt tätig an der Schnittstelle von Softwareentwicklung und künstlicher Intelligenz. Stärken: strukturierte Fehleranalyse, sauberer und wartbarer Code sowie schnelle Einarbeitung in neue Technologien. Ziel: eine Festanstellung als Softwareentwickler oder KI-Engineer in Deutschland.",
+  "experience": [
+    {
+      "role": "AI Environment & Evaluation Engineer",
+      "company": "Originator AI",
+      "location": "Remote (Paris, Frankreich)",
+      "start": "2025-08",
+      "end": "2026-10",
+      "context": "Reinforcement-Learning- und Computer-Use-Projekt für führende KI-Labore (Frontier AI): Umgebungen, in denen KI-Agenten reale Software bedienen und daraus lernen.",
+      "highlights": [
+        "Entwicklung realistischer RL-Umgebungen und Aufgaben auf Basis von Open-Source-Software, nachgebildeten Webanwendungen (Clones) und rundenbasierten Spielen für Training und Evaluierung von Computer-Use-Agenten.",
+        "Konzeption rundenbasierter Spielumgebungen (Spielregeln, Spielzustände, Zugabfolgen, Siegbedingungen) zur Bewertung strategischer Planung und mehrstufiger Entscheidungsfindung.",
+        "Entwicklung verifizierbarer Belohnungsfunktionen und automatisierter Bewertungssysteme (Graders) für RLVR sowie Erstellung von Bewertungs- und Präferenzdaten für RLHF; Aufgabenpakete mit Seed-Daten und reproduzierbaren Docker-Umgebungen.",
+        "Analyse von Agenten-Trajektorien und fehlgeschlagenen Testläufen zur Unterscheidung zwischen Modellfehlern und Mängeln in Aufgaben, Graders oder Umgebungen.",
+        "Fehlersuche und -behebung in Clones, Spielen und Open-Source-Anwendungen (u. a. Wiki.js, Mattermost, Taiga); Integration in MCP-basierte Agenten-Pipelines.",
+        "Täglicher Einsatz von Claude Code zur Beschleunigung von Entwicklung, Tests und Evaluierung."
+      ],
+      "skills": ["Reinforcement Learning", "RLHF", "RLVR", "Computer Use", "KI-Agenten-Evaluierung", "Grader-Design", "Docker", "MCP", "Claude Code", "Git", "Debugging"]
+    },
+    {
+      "role": "Softwareentwickler",
+      "company": "El Makina Digital SARL",
+      "location": "Bizerte, Tunesien",
+      "start": "2025-05",
+      "end": "2026-05",
+      "highlights": [
+        "Entwicklung und Wartung von Software- und Webanwendungen im Rahmen verschiedener Kundenprojekte.",
+        "Analyse technischer Anforderungen und Umsetzung passender Softwarelösungen.",
+        "Implementierung neuer Funktionen, Optimierung bestehender Anwendungen sowie Fehleranalyse und Debugging.",
+        "Durchführung von Softwaretests und Erstellung technischer Dokumentationen."
+      ],
+      "skills": ["Java", "Spring Boot", "Angular", "Node.js", "REST APIs", "SQL", "Git", "Softwaretests"]
+    },
+    {
+      "role": "Abschlusspraktikum – Mobile- & Softwareentwicklung",
+      "company": "Your Team in Tunisia",
+      "location": "Hammamet, Tunesien",
+      "start": "2024-02",
+      "end": "2024-10",
+      "context": "Abschlussprojekt des Studiums: Konzeption und Entwicklung einer mobilen Lernanwendung mit Flutter.",
+      "highlights": [
+        "Entwicklung einer plattformübergreifenden Lern-App (Android & iOS) mit Flutter und Dart – von der Anforderungsanalyse bis zur fertigen Anwendung.",
+        "Umsetzung zentraler Funktionen: Registrierung und Authentifizierung, Kurs- und Lektionsverwaltung, interaktive Quizze und Verfolgung des Lernfortschritts.",
+        "Anbindung an ein Backend über REST-APIs sowie Gestaltung einer intuitiven, responsiven Benutzeroberfläche.",
+        "Modellierung mit UML, agiles Vorgehen nach Scrum, Funktionstests und Fehlerbehebung; technische Dokumentation und Präsentation des Projekts vor der Prüfungskommission."
+      ],
+      "skills": ["Flutter", "Dart", "Mobile-Entwicklung", "REST APIs", "UI/UX", "UML", "Scrum", "Git"]
+    },
+    {
+      "role": "Praktikant – Softwareentwicklung",
+      "company": "Quebec Training Center",
+      "location": "La Manouba, Tunesien",
+      "start": "2023-06",
+      "end": "2023-08",
+      "highlights": [
+        "Durchführung eines praxisorientierten Softwareprojekts im Rahmen eines Sommerpraktikums.",
+        "Analyse von Anforderungen, Entwicklung technischer Lösungen sowie Umsetzung und Dokumentation des Projekts."
+      ],
+      "skills": ["Anforderungsanalyse", "Softwareentwicklung", "Technische Dokumentation"]
+    },
+    {
+      "role": "IT-Praktikant",
+      "company": "Les Ciments de Bizerte",
+      "location": "Bizerte, Tunesien",
+      "start": "2021-02",
+      "end": "2021-06",
+      "highlights": [
+        "Unterstützung der IT-Abteilung eines Industrieunternehmens (Zementherstellung) bei Installation, Konfiguration und Wartung von Arbeitsplatzrechnern, Druckern und Peripheriegeräten.",
+        "Einrichtung von Betriebssystemen und Standardsoftware sowie Verwaltung von Benutzerkonten und Zugriffsrechten.",
+        "Mitwirkung bei Betrieb und Überwachung des lokalen Netzwerks; Fehlerdiagnose bei Netzwerk- und Verbindungsproblemen.",
+        "Technischer Anwendersupport für Mitarbeitende verschiedener Abteilungen sowie Dokumentation von Störungen und Lösungen."
+      ],
+      "skills": ["IT-Support", "Hardware & Wartung", "Windows", "Netzwerke (LAN, TCP/IP)", "Benutzerverwaltung", "Dokumentation"]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Diplôme National d'Ingénieur – Informatik (Vertiefung Software Engineering)",
+      "school": "École Supérieure Privée d'Ingénierie et de Technologies (ESPRIT)",
+      "location": "Ariana, Tunesien",
+      "start": "2021-09",
+      "end": "2024-06",
+      "note": "ZAB-Zeugnisbewertung (2026): entspricht einem deutschen Hochschulabschluss auf Master-Ebene."
+    },
+    {
+      "degree": "Diplôme National de Licence Fondamentale – Informatik (Bachelor)",
+      "school": "Fakultät für Naturwissenschaften Bizerte",
+      "location": "Bizerte, Tunesien",
+      "start": "2018-09",
+      "end": "2021-06"
+    }
+  ],
+  "languages": [
+    { "name": "Arabisch", "level": "Muttersprache" },
+    { "name": "Englisch", "level": "Fließend – sicher im beruflichen Alltag" },
+    { "name": "Französisch", "level": "Fließend – sicher im beruflichen Alltag" },
+    { "name": "Deutsch", "level": "Gute Grundkenntnisse – kontinuierlicher Ausbau" }
+  ],
+  "skills": {
+    "Programmiersprachen": ["Java", "JavaScript", "Dart", "PHP", "C", "SQL", "HTML", "CSS"],
+    "Frameworks & Technologien": ["Spring Boot", "JEE", "Angular", "Node.js", "Flutter", ".NET", "Symfony"],
+    "Softwareentwicklung": ["REST APIs", "Microservices", "OOP", "Full-Stack", "Mobile"],
+    "KI & Reinforcement Learning": ["RLHF", "RLVR", "Computer-Use-Agenten", "LLM- & KI-Agenten-Evaluierung", "Prompt Engineering", "MCP"],
+    "Testumgebungen": ["Aufgaben- & Benchmark-Design", "Seed-Daten", "Automatisierte Graders"],
+    "KI-gestützte Entwicklung": ["Claude Code", "Codeanalyse", "Debugging"],
+    "Datenbanken": ["MySQL", "PostgreSQL", "Microsoft SQL Server"],
+    "Tools & Methoden": ["Git", "Docker", "CI/CD", "Jenkins", "Scrum", "UML"]
+  },
+  "softSkills": ["Teamfähigkeit", "Analytisches Denken", "Problemlösungskompetenz", "Kommunikationsfähigkeit", "Selbstständige und strukturierte Arbeitsweise"],
+  "projects": [
+    {
+      "name": "Mobile Lern-App",
+      "category": "Mobile · Flutter",
+      "description": "Abschlussprojekt: plattformübergreifende Lern-App mit Authentifizierung, Kursen, Quizzen und Lernfortschritt.",
+      "image": "images/flutter.png"
+    },
+    {
+      "name": "Verwaltung einer Immobilienagentur",
+      "category": "Web · Full-Stack",
+      "url": "https://github.com/charfidali/gestion-d-agence-immobiliere-",
+      "image": "images/estate.jpg"
+    },
+    {
+      "name": "Übersetzungs-Chatbot",
+      "category": "Web",
+      "url": "https://github.com/charfidali/chatbot-de-traduction",
+      "image": "images/traduction.jpg"
+    },
+    {
+      "name": "DevOps-CI/CD-Pipeline",
+      "category": "DevOps · Jenkins · Docker",
+      "url": "https://github.com/charfidali/Devops-Project/tree/stockTest",
+      "image": "images/jenkins-logo.jpg"
+    }
+  ]
+}

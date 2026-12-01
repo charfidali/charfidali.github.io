@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "title": "Mohamed Ali Charfi – Software Engineer (KI-Agenten & Full-Stack)",
+    "description": "Software Engineer für KI-Agenten-Umgebungen, Evaluierung und Full-Stack-Entwicklung. Wohnhaft in Wolfenbüttel. Sehen Sie zu, wie ein Agent meinen Lebenslauf bewertet – oder wechseln Sie in die klassische Ansicht."
+  },
+  "ui": {
+    "skipToCv": "Zum Lebenslauf springen",
+    "recruiterMode": "Recruiter-Ansicht",
+    "desktopMode": "Agenten-Desktop",
+    "watchAgent": "Agent ansehen",
+    "print": "Drucken / Als PDF speichern",
+    "downloadCv": "Lebenslauf herunterladen (PDF)",
+    "latest": "Zuletzt",
+    "openToWork": "Offen für Festanstellungen in Deutschland",
+    "language": "Sprache",
+    "close": "Schließen",
+    "dock": "Anwendungen",
+    "home": "Start",
+    "present": "heute",
+    "impressum": "Impressum",
+    "privacy": "Datenschutz",
+    "noCookies": "Keine Cookies. Kein Tracking."
+  },
+  "apps": {
+    "terminal": "Terminal",
+    "experience": "Erfahrung",
+    "browser": "Projekte",
+    "settings": "Einstellungen",
+    "mail": "Mail",
+    "grader": "Grader"
+  },
+  "experience": {
+    "heading": "Berufserfahrung",
+    "education": "Ausbildung",
+    "expand": "Details anzeigen",
+    "collapse": "Details ausblenden",
+    "matches": "passt zum Fokus"
+  },
+  "browser": {
+    "openGithub": "Auf GitHub öffnen",
+    "noRepo": "Kein öffentliches Repository"
+  },
+  "settings": {
+    "focus": "Schwerpunkte",
+    "focusHint": "Schwerpunkt aktivieren, um passende Stationen in „Erfahrung“ hervorzuheben.",
+    "allSkills": "Alle Kenntnisse",
+    "languages": "Sprachen",
+    "softSkills": "Soziale Kompetenzen",
+    "replay": "Agentenlauf wiederholen",
+    "areas": {
+      "ai": "KI & Agenten",
+      "fullstack": "Full-Stack-Web",
+      "mobile": "Mobile",
+      "devops": "DevOps & Tools",
+      "it": "IT-Support"
+    }
+  },
+  "mail": {
+    "to": "An",
+    "subject": "Betreff",
+    "subjectValue": "Ihr Portfolio",
+    "body": "Nachricht",
+    "send": "Mit Mail-App senden",
+    "placeholder": "Nachricht schreiben …",
+    "agentDraft": "Hallo Dali, ich habe Ihre Website gesehen – hätten Sie nächste Woche Zeit für ein Gespräch?",
+    "elsewhere": "Außerdem"
+  },
+  "agent": {
+    "panel": "Agenten-Trajektorie",
+    "task": "Aufgabe",
+    "taskText": "Kandidat Mohamed Ali Charfi für eine Software-/KI-Engineering-Stelle bewerten.",
+    "policy": "Policy: geskriptet (es ist ein Portfolio)",
+    "running": "läuft",
+    "stopped": "Steuerung an Sie übergeben",
+    "done": "Episode abgeschlossen",
+    "idle": "bereit",
+    "skip": "Überspringen",
+    "replay": "Wiederholen",
+    "download": "trajectory.jsonl herunterladen",
+    "handover": "Sie haben die Kontrolle. Alles hier ist echt – klicken Sie sich durch.",
+    "step": "Schritt",
+    "thoughts": {
+      "observe": "Ausgangszustand des Desktops erfassen.",
+      "openTerminal": "Terminal öffnen, um den Kandidaten zu identifizieren.",
+      "typeWhoami": "Identität abfragen.",
+      "enter": "Ausführen.",
+      "observe2": "Identität bestätigt. Als Nächstes den Werdegang prüfen.",
+      "openExperience": "„Erfahrung“ öffnen.",
+      "expandLatest": "Die letzte Station aufklappen.",
+      "scroll": "Aufgaben lesen.",
+      "openSettings": "Einstellungen öffnen, um nach Schwerpunkt zu filtern.",
+      "toggleAi": "„KI & Agenten“ aktivieren.",
+      "toggleFullstack": "„Full-Stack-Web“ aktivieren.",
+      "observe3": "Beide Schwerpunkte passen zu den letzten Stationen.",
+      "openMail": "Mail öffnen, um den Kandidaten zu kontaktieren.",
+      "focusBody": "Nachrichtenfeld fokussieren.",
+      "typeMail": "Nachricht entwerfen.",
+      "finish": "Aufgabe erledigt. Zur Bewertung einreichen."
+    }
+  },
+  "grader": {
+    "title": "Grader · Rubrik v1",
+    "criteria": [
+      { "label": "Agenten-Umgebungen & Graders (RLVR / RLHF)", "score": 0.98 },
+      { "label": "Full-Stack-Umsetzung (Spring Boot · Angular · Node.js)", "score": 0.95 },
+      { "label": "Mobile (Flutter, Android & iOS)", "score": 0.93 },
+      { "label": "Sprachen (AR · EN · FR · DE ↑)", "score": 0.90 }
+    ],
+    "reward": "Reward",
+    "verdict": "Urteil",
+    "hire": "EINSTELLEN",
+    "joke": "Hinweis: Den Grader hat der Kandidat ebenfalls geschrieben. Prüfergebnis: deterministisch, reproduzierbar, nur leicht schmeichelhaft.",
+    "cta": "Kontakt aufnehmen"
+  },
+  "terminal": {
+    "welcome": "dali.os Terminal – `help` listet alle Befehle.",
+    "help": "Verfügbare Befehle:",
+    "commands": {
+      "help": "Befehle anzeigen",
+      "whoami": "wer ist das?",
+      "skills": "Kenntnisse nach Gruppe",
+      "contact": "Kontakt",
+      "cat cv": "Kurzprofil + Lebenslauf",
+      "lang de|en": "Sprache wechseln"
+    },
+    "notFound": "Befehl nicht gefunden",
+    "tryHelp": "Versuchen Sie `help`.",
+    "label": "Terminal-Eingabe"
+  }
+}
