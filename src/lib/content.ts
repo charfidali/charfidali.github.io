@@ -71,7 +71,7 @@ const FOCUS_KEYWORDS: Record<FocusArea, string[]> = {
   ai: ['Reinforcement Learning', 'RLHF', 'RLVR', 'Computer Use', 'AI Agent Evaluation', 'Grader Design', 'MCP', 'Claude Code', 'Computer-Use Agents', 'LLM & Agent Evaluation', 'Prompt Engineering', 'Task & Benchmark Design', 'Seed Data', 'Automated Graders'],
   fullstack: ['Java', 'Spring Boot', 'Angular', 'Node.js', 'REST APIs', 'SQL', 'JavaScript', 'JEE', '.NET', 'Symfony', 'PHP', 'Microservices', 'Full-Stack', 'MySQL', 'PostgreSQL', 'Microsoft SQL Server', 'HTML', 'CSS', 'Software Testing'],
   mobile: ['Flutter', 'Dart', 'Mobile Development', 'Mobile', 'UI/UX'],
-  devops: ['Docker', 'Git', 'CI/CD', 'Jenkins', 'Scrum', 'UML', 'Debugging'],
+  devops: ['Docker', 'Git', 'CI/CD', 'Scrum', 'UML', 'Debugging'],
 };
 
 /** Which focus areas each experience entry (by index) matches. */

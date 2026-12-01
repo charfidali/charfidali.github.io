@@ -116,7 +116,7 @@
     "Environments & Evals": ["Task & Benchmark Design", "Seed Data", "Automated Graders"],
     "AI-Assisted Dev": ["Claude Code", "Code Analysis", "Debugging"],
     "Databases": ["MySQL", "PostgreSQL", "Microsoft SQL Server"],
-    "Tools & Methods": ["Git", "Docker", "CI/CD", "Jenkins", "Scrum", "UML"]
+    "Tools & Methods": ["Git", "Docker", "CI/CD", "Scrum", "UML"]
   },
   "softSkills": ["Teamwork", "Analytical thinking", "Problem solving", "Communication", "Independent, structured work"],
   "projects": [
@@ -140,7 +140,7 @@
     },
     {
       "name": "DevOps CI/CD Pipeline",
-      "category": "DevOps · Jenkins · Docker",
+      "category": "DevOps · CI/CD · Docker",
       "url": "https://github.com/charfidali/Devops-Project/tree/stockTest",
       "image": "images/jenkins-logo.jpg"
     }
